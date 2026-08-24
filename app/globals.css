@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 40% 97%;
+    --foreground: 40 6% 14%;
+    --card: 45 40% 98%;
+    --card-foreground: 40 6% 14%;
+    --popover: 45 40% 98%;
+    --popover-foreground: 40 6% 14%;
+    --primary: 72 19% 32%;
+    --primary-foreground: 45 40% 97%;
+    --secondary: 66 22% 93%;
+    --secondary-foreground: 72 19% 25%;
+    --muted: 45 25% 93%;
+    --muted-foreground: 40 6% 42%;
+    --accent: 66 22% 90%;
+    --accent-foreground: 72 19% 25%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 45 40% 97%;
+    --border: 45 18% 86%;
+    --input: 45 18% 86%;
+    --ring: 72 19% 32%;
+    --chart-1: 72 19% 32%;
+    --chart-2: 40 20% 60%;
+    --chart-3: 45 18% 78%;
+    --chart-4: 30 30% 50%;
+    --chart-5: 20 25% 40%;
+    --radius: 0.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-luxe text-olive font-medium;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+.placeholder-shimmer {
+  background-image: linear-gradient(135deg, #F3EFE6 0%, #EAE4D6 40%, #F3EFE6 80%);
+}
